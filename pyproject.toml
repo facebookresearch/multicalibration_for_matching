@@ -1,7 +1,7 @@
 [project]
 name = "wmcal"
 version = "0.1.0"
-description = "Weighted Multicalibration - ICML 2026 Submission"
+description = "Code for Multicalibration Yields Better Matchings (ICML 2026)"
 readme = "README.md"
 requires-python = ">=3.13"
 authors = [{ name = "Cem Sirin" }]

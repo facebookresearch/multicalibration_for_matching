@@ -1,7 +1,8 @@
 # Multicalibration Yields Better Matchings
 
-Code accompanying the paper *Weighted Multicalibration Yields Better Matchings*
-(ICML 2026 submission).
+Code accompanying the paper
+[*Multicalibration Yields Better Matchings*](https://openreview.net/forum?id=G1bzbJtcHD),
+accepted at ICML 2026.
 
 ## Quickstart
 
@@ -30,6 +31,20 @@ This project is MIT-licensed. See [LICENSE](LICENSE).
 
 ## Citation
 
-If you use this code in your research, please cite our paper (forthcoming, ICML
-2026). A BibTeX entry will be added here once the camera-ready version is
-published.
+If you use this code in your research, please cite:
+
+```bibtex
+@inproceedings{colinibaldeschi2026multicalibration,
+  title     = {Multicalibration Yields Better Matchings},
+  author    = {Colini Baldeschi, Riccardo and Di Gregorio, Simone and
+               Fioravanti, Simone and Fusco, Federico and Guy, Ido and
+               Haimovich, Daniel and Leonardi, Stefano and Linder, Fridolin and
+               Perini, Lorenzo and Russo, Matteo and Sirin, Cem and Tax, Niek},
+  booktitle = {International Conference on Machine Learning},
+  year      = {2026},
+  url       = {https://openreview.net/forum?id=G1bzbJtcHD},
+}
+```
+
+This entry will be updated with the official PMLR citation once the proceedings
+are published.
